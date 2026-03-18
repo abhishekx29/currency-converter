@@ -5,9 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Currency Converter</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   </head>
   <body>
     <script src="script.js"></script>
-    <h1>hello calc</h1>
+    <div class="container">
+      <img src="images/currency.png" alt="" width="250px" height="150px">
+      <form action="">
+        <div class="amount">
+          <p>Enter Amount</p>
+          <input id="amount" type="number" value="100" />
+        </div>
+
+        <div class="container2">
+          <h5>From</h5>  
+          <h5>To</h5>
+
+        </div>
+
+  <div class="dropdown">
+    <div class="select-container">
+      <img src="https://flagsapi.com/US/shiny/64.png" />
+      <select name="from" id="from">
+        
+      </select>
+    </div>
+    <i class="fa-solid fa-rotate"></i>  
+    <div class="to">
+      <div class="select-container">
+        <img src="https://flagsapi.com/IN/shiny/64.png" />
+        <select name="to" id="to">
+        
+        </select>
+      </div>
+</div>
+</div>
+<div id="result" class="mgs">1 USD = 90.25 INR</div>
+<button>
+  Get Exchange Rate
+</button>
+      </div>
+      </form>
+    
+   <script src="codes.js"></script>
+   <script src="app.js"></script>
+
   </body>
 </html>
