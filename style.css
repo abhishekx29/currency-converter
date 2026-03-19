@@ -16,7 +16,8 @@ body{
     font-weight: 300;
     color: white;
     font-family: poppins;
-    width: 34%;
+    width: 100%;
+    text-align: center;
     background-color: #FC466B;
     padding: 5px;
     border-radius: 0.5rem;
@@ -54,12 +55,11 @@ form select, button, input{
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    margin-top: 2rem;
 }
 .mgs{
     text-align: center;
     font-size: 1rem;
-   
+   color: white;
     margin-top: 1rem;
 }
 
