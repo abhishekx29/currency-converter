@@ -11,9 +11,19 @@ body{
     background-image: url("images/background.jpg");
     background-size:cover;  
 }
-
+.amount p{
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: white;
+    font-family: poppins;
+    width: 34%;
+    background-color: #FC466B;
+    padding: 5px;
+    border-radius: 0.5rem;
+}
 .container{
-    background-color: white;
+background: #22a0c3;
+background: linear-gradient(0deg, #3F5EFB 30%,#FC466B 100%);
     padding: 2rem;
     border-radius: 2rem;
     min-height: 55vh;
